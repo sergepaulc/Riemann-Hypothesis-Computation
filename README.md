@@ -74,25 +74,13 @@ The downloader checks the recorded input fingerprints. Documentation is not chec
 
 The eight publication figures are supplied with the paper. The numerical runners also regenerate experiment diagnostic plots. Rebuilding every publication panel pixel-for-pixel and every historical calibration is not claimed; see the reproduction guide.
 
-## Release and citation
-
-- [Release notes](RELEASE_NOTES.md)
-  
-- [Citation metadata](CITATION.cff)
-
-Carrasco, SP (2026). Riemann Hypothesis Computation: reproducibility code and data (Version 1.0). (https://github.com/sergepaulc/Riemann-Hypothesis-Computation)
-  
-- [License](LICENSE) and [third-party notices](NOTICE.md)
-
-The existing MIT license for original code and documentation is retained. The notices explain the separate status of third-party data.
-
-## Release, Citation, and Licensing
-
 ## Release notes
 See the [Version 1.0 release notes](RELEASE_NOTES.md) for details on the computational experiments and their reproducibility.
 
 ## Citation
-Carrasco, SP (2026). *Riemann Hypothesis Computation: reproducibility code and data (Version 1.0).* https://github.com/sergepaulc/Riemann-Hypothesis-Computation. See also the [citation metadata](CITATION.cff).
+Carrasco, SP (2026). *Riemann Hypothesis Computation: reproducibility code and data (Version 1.0).* https://github.com/sergepaulc/Riemann-Hypothesis-Computation. 
+See also the [citation metadata](CITATION.cff).
 
 ## Licensing
-Original code and documentation are distributed under the [MIT License](LICENSE). Third-party data are subject to their respective [terms and conditions](NOTICE.md).
+Original code and documentation are distributed under the [MIT License](LICENSE). 
+Third-party data are subject to their respective [terms and conditions](NOTICE.md).
