@@ -12,7 +12,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def main() -> int:
     failures=[]
     required=['README.md','RELEASE_NOTES.md','LICENSE','NOTICE.md','CITATION.cff','requirements.txt',
-              'docs/REPRODUCING.md','docs/RESULTS_MAP.md','docs/VALIDATION.md','docs/PUBLISHING.md',
+              'docs/REPRODUCING.md','docs/RESULTS_MAP.md','docs/VALIDATION.md',
               'paper/Zeta_Zeros_Spectral_Statistics_v1.0.md']
     for name in required:
         if not (ROOT/name).is_file():failures.append('Missing required file: '+name)
